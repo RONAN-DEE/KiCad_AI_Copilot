@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "kicad": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "F:\\KiCad_Workspace\\Kicad_AI_EP5\\KiCAD-MCP-Server\\dist\\index.js"
+      ],
+      "env": {
+        "KICAD_PYTHON": "C:\\Program Files\\KiCad\\10.0\\bin\\python.exe"
+      }
+    }
+  },
+  "inputs": []
+}
