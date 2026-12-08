@@ -26,14 +26,12 @@
 
 นำ Path ของไฟล์ที่ Build เสร็จแล้วไปผูกเข้ากับแอป Claude Desktop
 1. เปิดไฟล์ตั้งค่า claude_desktop_config.json
-	- วิธีลัดผ่านแอป: เปิดแอป Claude Desktop > ไปที่เมนู Settings (การตั้งค่า) > เลือกแถบ Developer > กดปุ่ม Edit Config ระบบจะเปิดโฟลเดอร์ที่เก็บไฟล์ให้ทันที
-	- ตำแหน่งไฟล์โดยตรง:
-		- Windows: %APPDATA%\Claude\claude_desktop_config.json
+- วิธีลัดผ่านแอป: เปิดแอป Claude Desktop > ไปที่เมนู Settings (การตั้งค่า) > เลือกแถบ Developer > กดปุ่ม Edit Config ระบบจะเปิดโฟลเดอร์ที่เก็บไฟล์ให้ทันที
+- ตำแหน่งไฟล์โดยตรง Windows: %APPDATA%\Claude\claude_desktop_config.json
 2. เพิ่มโค้ดการตั้งค่าลงในไฟล์ (เปิดด้วย Notepad, VS Code หรือ TextEdit)
-	- หากในไฟล์ยังว่างเปล่า ให้คัดลอกโค้ดด้านล่างไปวาง (หากมี MCP ตัวอื่นอยู่แล้ว ให้แทรกเฉพาะส่วนของ "kicad" เข้าไปภายใต้ "mcpServers")
-
-3. บันทึกไฟล์ (Save) และรีสตาร์ท Claude Desktop
-	- ต้องกด Quit / Exit ออกจากโปรแกรม Claude Desktop แบบสมบูรณ์ (ดูที่ System Tray มุมขวาล่างบน Windows หรือแถบด้านบนบน macOS) แล้วเปิดขึ้นมาใหม่
+- หากในไฟล์ยังว่างเปล่า ให้คัดลอกโค้ดด้านล่างไปวาง (หากมี MCP ตัวอื่นอยู่แล้ว ให้แทรกเฉพาะส่วนของ "kicad" เข้าไปภายใต้ "mcpServers")
+https://github.com/RONAN-DEE/KiCad_AI_Copilot/blob/main/EP_5/claude_desktop_config.json
+3. บันทึกไฟล์ (Save) และรีสตาร์ท Claude Desktop ต้องกด Quit / Exit ออกจากโปรแกรม Claude Desktop แบบสมบูรณ์ (ดูที่ System Tray มุมขวาล่างบน Windows หรือแถบด้านบนบน macOS) แล้วเปิดขึ้นมาใหม่
 
 
 
