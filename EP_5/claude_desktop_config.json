@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kicad": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\ชื่อผู้ใช้ของคุณ\\KiCAD-MCP-Server\\dist\\index.js"
+      ],
+      "env": {
+        "KICAD_PYTHON": "C:\\Program Files\\KiCad\\10.0\\bin\\python.exe"
+      }
+    }
+  }
+}
