@@ -33,6 +33,9 @@
 https://github.com/RONAN-DEE/KiCad_AI_Copilot/blob/main/EP_5/claude_desktop_config.json
 3. บันทึกไฟล์ (Save) และรีสตาร์ท Claude Desktop ต้องกด Quit / Exit ออกจากโปรแกรม Claude Desktop แบบสมบูรณ์ (ดูที่ System Tray มุมขวาล่างบน Windows หรือแถบด้านบนบน macOS) แล้วเปิดขึ้นมาใหม่
 
+## 4. ทดสอบการใช้งาน
+- เมื่อเปิด Claude Desktop ขึ้นมาใหม่ ให้สังเกตที่ช่องพิมพ์ข้อความ จะมี ไอคอนรูปปลั๊กไฟหรือเครื่องมือ (MCP Tools) ปรากฏขึ้น และมีเครื่องมือของ kicad แสดงอยู่
+- ลองพิมพ์คำสั่งทดสอบ เช่น "ช่วยตรวจสอบโปรเจกต์ KiCad ในโฟลเดอร์ [ระบุ Path โปรเจกต์ของคุณ] ให้หน่อย" หรือ "ช่วยอ่านรายการอุปกรณ์ (BOM) จากไฟล์ Schematic นี้"
 
 
 
