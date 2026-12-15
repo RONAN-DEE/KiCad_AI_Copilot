@@ -1,4 +1,8 @@
-# ตัวอย่าง Prompt สำหรับออกแบบวงจร Buck Converter ผ่าน Claude Desktop เชื่อมต่อ MCP :  mixelpixx/KiCAD-MCP-Server
+
+# ตัวอย่างวิธีการออกแบบ PCB ด้วย Claude Code [Step-by-Step]
+Ref : https://jlcpcb.com/blog/kicad-mcp-how-to-design-a-pcb-with-claude-code
+# ขั้นตอนและตัวอย่าง Prompt สำหรับออกแบบวงจร Buck Converter ผ่าน Claude Desktop เชื่อมต่อ KiCAD-MCP-Server :  mixelpixx 
+https://github.com/mixelpixx/KiCAD-MCP-Server
 ## เฟส 1: ตรวจสอบสเปก เลือกพาร์ท JLCPCB และสรุป Netlist
 ฉันต้องการออกแบบแผ่นวงจรพิมพ์ (PCB) วงจร Buck Converter 
 สเปกวงจรที่ต้องการ:
